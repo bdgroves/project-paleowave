@@ -28,11 +28,14 @@ dis["geometry"] = dis.geometry.simplify(0.0008)
 dis.to_file(S / "units.geojson", driver="GeoJSON", COORDINATE_PRECISION=4)
 
 T = pd.read_csv(D / "targets.csv")
+# Wilderness and wilderness study areas, from BLM's layer, looked up point by point on December 29, 2026
+land = pd.read_csv(ROOT / "data" / "land_check.csv", keep_default_na=False)
+special = land[land["list"] == "v4"].set_index("target").special
 feats = []
 for _, t in T.iterrows():
     tid = f"T{int(t['rank']):02d}"
     feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(t.lon, 5), round(t.lat, 5)]},
-                  "properties": {"id": tid, "rank": int(t["rank"]), "unit": t.unit.replace("within 300 m of mapped unit", "just outside a mapped Triassic edge"), "tierA": bool(t.tierA), "land": t.land,
+                  "properties": {"id": tid, "rank": int(t["rank"]), "unit": t.unit.replace("within 300 m of mapped unit", "just outside a mapped Triassic edge"), "tierA": bool(t.tierA), "land": t.land, "special": special[tid],
                                  "km_known": float(t.km_known), "slope": round(float(t.slope), 1),
                                  "panel": f"v4/{tid}.jpg" if (S / f"{tid}.jpg").exists() else None}})
 (S / "targets.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}))

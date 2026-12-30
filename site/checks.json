@@ -1,4 +1,5 @@
 {
+ "sklearn": "1.9.1",
  "records": 30,
  "places": 18,
  "largest_place_records": 6,
@@ -12,6 +13,20 @@
   "background_flagged": 0.03,
   "auc_by_record": 0.985,
   "auc_by_place": 0.857
+ },
+ "v12_no_ruggedness": {
+  "places_found": 6,
+  "background_flagged": 0.096,
+  "auc_by_place": 0.705
+ },
+ "v12_no_ruggedness_no_slope": {
+  "places_found": 2,
+  "background_flagged": 0.093,
+  "auc_by_place": 0.562
+ },
+ "v3": {
+  "background": 982,
+  "background_unmeasured": 523
  },
  "tri": {
   "fossil_ratio": 7.72,
@@ -27,5 +42,10 @@
   "target_max_km": 166.4,
   "records_on_unit": 7,
   "record_median_km": 7.3
+ },
+ "geology_full_map": {
+  "targets_on_unit": 5,
+  "target_median_km": 5.5,
+  "records_on_unit": 12
  }
 }

@@ -2,7 +2,9 @@
 Build the page's data from the model outputs committed in data/ (nothing is retrained here):
 
   site/targets.geojson   the v3 top 50, with the close-up terrain panel for the 20 that have one,
-                         and how far each sits from the mapped Triassic marine rocks
+                         how far each sits from the mapped Triassic marine rocks, and whose land it is
+                         (data/land_check.csv: BLM's surface management and wilderness layers, looked
+                         up point by point on December 29, 2026)
   site/known.geojson     the training records, grouped into places, with taxa, formation, reference;
                          plus any PBDB record (from site/pbdb_live.json) at a place the model never saw
   site/triassic.geojson  the TRc / TRmt units from the state geologic map, simplified for the web
@@ -34,6 +36,8 @@ lid = pd.read_csv(D / "model" / "paleowave_top20_lidar.csv")
 tp = gpd.GeoDataFrame(t, geometry=gpd.points_from_xy(t.longitude, t.latitude), crs=4326)
 tp["km_triassic"] = (tp.to_crs(32611).distance(union) / 1000).round(1)
 known = pd.read_csv(D / "model" / "paleowave_v3_training_features.csv")
+land = pd.read_csv(D / "land_check.csv", keep_default_na=False)
+land = land[land["list"] == "v3"].set_index("target")
 
 
 def km(lat, lon, lats, lons):
@@ -54,7 +58,8 @@ for _, r in tp.iterrows():
                                  "rank_v2": None if pd.isna(r.get("rank_v2")) else int(r.rank_v2),
                                  "elev_m": round(float(r.elevation_m)), "slope": round(float(r.slope_deg), 1),
                                  "km_known": round(float(nk), 1), "km_triassic": float(r.km_triassic),
-                                 "submodel": r.submodel, "panel": panel}})
+                                 "submodel": r.submodel, "panel": panel,
+                                 "land": land.manager[str(int(r.v3_rank))], "special": land.special[str(int(r.v3_rank))]}})
 (S / "targets.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}))
 
 # known places

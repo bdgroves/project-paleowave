@@ -1,8 +1,8 @@
 <?xml version="1.0" ?>
 <gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="PaleoWave" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
-    <name>PaleoWave Ichthyosaur Target Sites</name>
-    <desc>ML-predicted fossil localities, central Nevada. PERMIT REQUIRED for vertebrate fossil collection on federal land.</desc>
+    <name>PaleoWave first list (old, land not checked)</name>
+    <desc>OLD LIST: these are the first version's fifty points, kept for the record. Nobody checked who owns the land under them, and at least two are on tribal land. Don't navigate by this file. Use the version 4 list at brooksgroves.com/project-paleowave and check land ownership and closures first. Model-suggested spots in central Nevada, not known fossil localities. PERMIT REQUIRED for vertebrate fossil collection on federal land.</desc>
   </metadata>
   <wpt lat="40.404722" lon="-118.243889">
     <name>PW-01</name>
@@ -90,7 +90,7 @@
   </wpt>
   <wpt lat="39.159167" lon="-118.860833">
     <name>PW-15</name>
-    <desc>Priority #15 | Score: 0.8394 | ML: 0.8394 | 124118m to TRc | TRc Triassic limestone. PERMIT REQUIRED for vertebrate fossils on federal land.</desc>
+    <desc>TRIBAL LAND: do not enter without the tribe's permission. Priority #15 | Score: 0.8394 | ML: 0.8394 | 124118m to TRc | TRc Triassic limestone. PERMIT REQUIRED for vertebrate fossils on federal land.</desc>
     <sym>Flag, Green</sym>
     <type>Waypoint</type>
   </wpt>
@@ -114,7 +114,7 @@
   </wpt>
   <wpt lat="39.024167" lon="-118.770556">
     <name>PW-19</name>
-    <desc>Priority #19 | Score: 0.8201 | ML: 0.8201 | 126554m to TRc | TRc Triassic limestone. PERMIT REQUIRED for vertebrate fossils on federal land.</desc>
+    <desc>TRIBAL LAND: do not enter without the tribe's permission. Priority #19 | Score: 0.8201 | ML: 0.8201 | 126554m to TRc | TRc Triassic limestone. PERMIT REQUIRED for vertebrate fossils on federal land.</desc>
     <sym>Flag, Green</sym>
     <type>Waypoint</type>
   </wpt>

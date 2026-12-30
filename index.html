@@ -7,9 +7,9 @@
 <link rel="canonical" href="https://brooksgroves.com/project-paleowave/">
 <meta property="og:url" content="https://brooksgroves.com/project-paleowave/">
 <meta property="og:type" content="website">
-<meta name="description" content="A terrain model that suggests where central Nevada's Triassic ichthyosaurs might still be exposed, rechecked honestly: what it can do, what it can't, and 50 places to look.">
+<meta name="description" content="A terrain model that suggests where central Nevada's Triassic ichthyosaurs might still be exposed, rechecked honestly: what it can do, what it can't, and 40 places to look.">
 <meta property="og:title" content="PaleoWave: where Nevada's ichthyosaurs might still be buried">
-<meta property="og:description" content="A terrain model of central Nevada's ichthyosaur country, rechecked honestly, with 50 places to look.">
+<meta property="og:description" content="A terrain model of central Nevada's ichthyosaur country, rechecked honestly, with 40 places to look.">
 <meta property="og:image" content="https://brooksgroves.com/project-paleowave/assets/paleowave_flag_social.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -104,7 +104,7 @@ footer a{color:var(--sand)}
 <main class="wrap">
   <section id="v4">
     <h2>Where to look now</h2>
-    <p class="lede">Version 4, October 2026, starts from how fossils actually turn up. You need three things at once: <b>the right rock</b> (the marine limestones and shales the ichthyosaurs were buried in), <b>that rock bare and eroding</b> (not under alluvium or sagebrush), and <b>ground you're allowed to walk</b>. So v4 searches only the Triassic marine formations on the Geologic Map of Nevada (1:250,000, formation by formation) plus a kilometre around them. It measures the ground on a 30 m grid with USGS 3DEP elevation and Sentinel-2 summer imagery, including a carbonate index (limestone darkens one of Sentinel-2's infrared bands). Then it asks which of that ground looks most like the places ichthyosaurs have already been found, keeping the targets on BLM land and out of Berlin–Ichthyosaur State Park.</p>
+    <p class="lede">Version 4, October 2026, starts from how fossils actually turn up. You need three things at once: <b>the right rock</b> (the marine limestones and shales the ichthyosaurs were buried in), <b>that rock bare and eroding</b> (not under alluvium or sagebrush), and <b>ground you're allowed to walk</b>. So v4 searches only the Triassic marine formations on the <a href="https://doi.org/10.3133/ds249">Geologic Map of Nevada</a> (Crafford 2007, 1:250,000, formation by formation) plus a kilometre around them. It measures the ground on a 30 m grid with USGS 3DEP elevation and Sentinel-2 summer imagery, including a carbonate index (limestone darkens one of Sentinel-2's infrared bands). Then it asks which of that ground looks most like the places ichthyosaurs have already been found, keeping the targets on BLM land and out of Berlin–Ichthyosaur State Park. Six of the forty are in the Cain Mountain Wilderness, where you walk in, and two are in the Augusta Mountains Wilderness Study Area. The table says which.</p>
     <div id="map4" role="region" aria-label="Map of version 4: Triassic marine rock, the best-scoring ground, known ichthyosaur places and forty targets"></div>
     <div class="key">
       <span><i class="sq" style="background:rgba(19,82,79,.55)"></i>Ichthyosaur formations (Prida, Favret, Augusta Mtn, Cane Spring, Natchez Pass, Luning, Gabbs)</span>
@@ -118,13 +118,13 @@ footer a{color:var(--sand)}
     <p class="note" id="note4"></p>
     <h3 style="margin-top:28px">Forty places to look</h3>
     <div class="tbl"><table id="targets4"><thead><tr><th>#</th><th>Where</th><th>Rock</th><th>Nearest known place</th><th>Slope</th><th>Land</th><th>Close-up</th></tr></thead><tbody></tbody></table></div>
-    <p class="note">T01–T30 are in the formations ichthyosaurs come from; T31–T40 are other marine Triassic rock, a longer shot. Every target is at least 2 km from a known place and 1.5 km from the next target. Each close-up is a 3 km square: Sentinel-2 on the left, a 10 m hillshade on the right, the mapped Triassic units outlined. The full list with every measurement is <a href="https://github.com/bdgroves/project-paleowave/blob/main/data/v4/targets.csv">targets.csv</a>, and the code is <a href="https://github.com/bdgroves/project-paleowave/blob/main/tools/v4/model.py">tools/v4/model.py</a>.</p>
+    <p class="note">T01–T30 are in the formations ichthyosaurs come from; T31–T40 are other marine Triassic rock, a longer shot. Every target is at least 2 km from a known place and 1.5 km from the next target. Each close-up is a 3 km square: Sentinel-2 on the left, a 10 m hillshade on the right, the mapped Triassic units outlined; T07 doesn't have one yet. The full list with every measurement is <a href="https://github.com/bdgroves/project-paleowave/blob/main/data/v4/targets.csv">targets.csv</a>, and the code is <a href="https://github.com/bdgroves/project-paleowave/blob/main/tools/v4/model.py">tools/v4/model.py</a>.</p>
     <div class="gallery" id="gallery4"></div>
   </section>
 
   <section>
     <h2>The earlier model (v1–v3)</h2>
-    <p class="lede">Two hundred and forty million years ago central Nevada was the floor of a warm sea, and ichthyosaurs, dolphin-shaped marine reptiles up to the size of a bus, swam in it. Their bones are in the limestone of ranges like the Humboldt, Augusta and Shoshone Mountains, and paleontologists have recorded them at a handful of places. PaleoWave learned what the ground looks like at those places and scored other ground by how alike it looks. Tap any dot.</p>
+    <p class="lede">About 245 million years ago central Nevada was the floor of a warm sea, and ichthyosaurs swam in it: long-bodied marine reptiles, early relatives of the dolphin-shaped ones, up to the size of a bus. Their bones are in the limestone of the Humboldt Range and the Augusta Mountains. The great <em>Shonisaurus</em> of the Shoshone Mountains came some 15 million years later. Paleontologists have recorded them at a handful of places. PaleoWave learned what the ground looks like at those places and scored other ground by how alike it looks. Tap any dot.</p>
     <div id="map" role="region" aria-label="Map of known ichthyosaur places and PaleoWave's targets in central Nevada"></div>
     <div class="key">
       <span><i style="background:#0d2b1f;border-color:#e0ad44"></i>Known ichthyosaur place (PBDB)</span>
@@ -143,10 +143,11 @@ footer a{color:var(--sand)}
   </section>
 
   <section>
-    <h2>v3's fifty places</h2>
-    <p class="lede">The current model (v3) splits the north (the Prida and Favret rocks, north of 39.5°N) from the south (Luning and Gabbs), and scores terrain on elevation, slope, aspect, ruggedness and topographic position: whether a spot sits in a basin or on a ridge. Bones end up where the sea floor was, and they come to light where erosion is stripping it; basins and lower slopes score better than ridge crests. Treat these as places to go and look, not as predictions.</p>
-    <div class="tbl"><table id="targets"><thead><tr><th>#</th><th>Where</th><th>Score</th><th>Setting</th><th>Nearest known</th><th>From mapped Triassic</th><th>Close-up</th></tr></thead><tbody></tbody></table></div>
-    <p class="note">Score is the v3 random forest's probability, 0 to 1. "From mapped Triassic" is the distance to the Triassic layer v3 used, which held only two of the state map's Triassic units and left out the Luning and Gabbs; version 4, above, uses every marine Triassic formation. The full list, with every column, is <a href="https://github.com/bdgroves/project-paleowave/blob/main/data/model/paleowave_v3_top50.csv">paleowave_v3_top50.csv</a>; GPX and KMZ files for a GPS are in <a href="https://github.com/bdgroves/project-paleowave/tree/main/outputs">outputs/</a>.</p>
+    <h2>v3's fifty points</h2>
+    <p class="lede">The last of the earlier models (v3) splits the north (the Prida and Favret rocks, north of 39.5°N) from the south (Luning and Gabbs), and scores terrain on elevation, slope, aspect, ruggedness and topographic position: whether a spot sits in a basin or on a ridge. Basins and lower slopes score better than ridge crests. These aren't predictions, and I'd start with version 4's list instead.</p>
+    <p class="note"><b>Not all of this is public land.</b> I first checked who owns the ground on December 29, 2026. On BLM's map, 43 of the fifty are on BLM land, five are on tribal land, one is on military land and one is private. (Some are nearly on top of each other, so the five tribal ones are really two spots.) Don't go to those seven without permission: they're numbers 32, 35, 36, 38, 44, 49 and 50, and the map marks them when you tap.</p>
+    <div class="tbl"><table id="targets"><thead><tr><th>#</th><th>Where</th><th>Score</th><th>Setting</th><th>Nearest known</th><th>From mapped Triassic</th><th>Land</th><th>Close-up</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">Score is the v3 random forest's probability, 0 to 1. "From mapped Triassic" is the distance to the Triassic layer v3 used, which held only two of the state map's Triassic units and left out the Luning and Gabbs; version 4, above, uses every marine Triassic formation. The full list, with every column, is <a href="https://github.com/bdgroves/project-paleowave/blob/main/data/model/paleowave_v3_top50.csv">paleowave_v3_top50.csv</a>; whose land each is on is in <a href="https://github.com/bdgroves/project-paleowave/blob/main/data/land_check.csv">land_check.csv</a>. The GPX and KMZ files in <a href="https://github.com/bdgroves/project-paleowave/tree/main/outputs">outputs/</a> hold the first version's list, which never had a full land check, so please don't navigate by them.</p>
   </section>
 
   <section>
@@ -160,8 +161,8 @@ footer a{color:var(--sand)}
       <h2>Nevada's ichthyosaurs</h2>
       <p>Nevada's ichthyosaur rocks span most of the Triassic, and they're not one formation but several, from different times and places on what was the western edge of Pangaea.</p>
       <div class="ages">
-        <div><b>Prida &amp; Favret</b><span>Middle Triassic, about 245–237 million years ago · Humboldt Range, Augusta Mountains</span><em>Cymbospondylus</em>, and <em>Thalattoarchon</em>, one of the first marine reptiles that could hunt prey as big as itself.</div>
-        <div><b>Luning</b><span>Late Triassic, about 230–215 million years ago · Shoshone Mountains</span><em>Shonisaurus popularis</em>, Nevada's state fossil, the great ichthyosaurs of Berlin–Ichthyosaur State Park.</div>
+        <div><b>Prida &amp; Favret</b><span>Middle Triassic, mostly about 247–241 million years ago · Humboldt Range, Augusta Mountains</span><em>Cymbospondylus</em>, and <em>Thalattoarchon</em>, one of the first marine reptiles that could hunt prey as big as itself.</div>
+        <div><b>Luning</b><span>Late Triassic; the <em>Shonisaurus</em> beds are about 230 million years old (PBDB lists them a little younger) · Shoshone Mountains</span><em>Shonisaurus popularis</em>, Nevada's state fossil, the great ichthyosaurs of Berlin–Ichthyosaur State Park.</div>
         <div><b>Gabbs</b><span>Latest Triassic · Gabbs Valley Range</span>A single record in the training data.</div>
       </div>
       <p class="note">Two corrections to the old README: Luning and Gabbs are Late Triassic, not Middle Triassic equivalents of the Prida; and <em>Shonisaurus popularis</em>, though huge, isn't the largest Triassic ichthyosaur known. Larger ones have since been described from Canada and Britain.</p>
@@ -172,13 +173,15 @@ footer a{color:var(--sand)}
         <h3>Look, photograph, report. Don't collect.</h3>
         <p>Vertebrate fossils on federal land (most of this country is BLM) can only be collected under a permit, under the Paleontological Resources Preservation Act. Collecting at Berlin–Ichthyosaur State Park isn't allowed at all. If you find bone, photograph it in place with something for scale, note the coordinates, and tell the BLM field office. A find that stays in the ground with good notes is worth far more to science than one in a backpack.</p>
         <p>This is remote, hot, roadless country. Carry more water than you think, tell someone your route, and don't count on a phone signal.</p>
+        <p><b>Check whose land it is before you go.</b> Wilderness means walking in: no vehicles, no bikes. Tribal land needs the tribe's permission, and private land needs the owner's. That goes for the known places too: the ground where Berkeley's crew dug in 1905 was <a href="https://ucmp.berkeley.edu/about/history/saurexped1905/saurexped1905_revisited.php">private as of a 2017 visit</a>. The <a href="https://www.frtcmodernization.com/">Navy's ranges around Fallon</a> have been growing, so look up current closures. The <a href="https://www.blm.gov/programs/paleontology/collecting-fossils">BLM's fossil rules</a> are here, and so are its <a href="https://www.blm.gov/locations">field offices</a>.</p>
+        <p>PaleoWave is a hobby project. It isn't a survey, a land title check or permission to go anywhere, and the pins for the known places can be kilometres off.</p>
       </div>
     </div>
   </section>
 
   <section>
     <h2>What's next</h2>
-    <p class="lede">Version 4 did most of last month's list: it scores the whole outcrop, tests on held-out places, and uses the formation-level geology. What it needs now is more known places, because sixteen is very few to learn from. The exact locality data museums hold for the Augusta Mountains specimens would help most; I've asked the Cincinnati Museum Center, and the Field Museum is next. And it needs boots: nobody has walked a v4 target yet. If you do, I'd love to hear what you find.</p>
+    <p class="lede">Version 4 did most of last month's list: it scores the whole outcrop, tests on held-out places, and uses the formation-level geology. What it needs now is more known places, because sixteen is very few to learn from. The exact locality data museums hold would help most: the Cincinnati Museum Center has fifteen <em>Cymbospondylus</em> catalogue entries from the Favret Formation, and I've asked for theirs. The Field Museum is next. The Paleobiology Database has gaps too: as of December 2026 it has no record of <em>Cymbospondylus youngorum</em>, the giant described from the Augusta Mountains in 2021. And it needs boots: as far as I know, nobody has walked a v4 target yet. If you do, I'd love to hear what you find.</p>
   </section>
 </main>
 
@@ -186,7 +189,7 @@ footer a{color:var(--sand)}
 
 <footer>
   <div class="wrap">
-    Data: <a href="https://paleobiodb.org">Paleobiology Database</a> (checked weekly) · USGS 3DEP elevation · Nevada Bureau of Mines and Geology state geologic map via the USGS State Geologic Map Compilation · literature from Merriam (1906, 1908) to Klein et al. (2020).<br>
+    Data: <a href="https://paleobiodb.org">Paleobiology Database</a> (checked weekly) · USGS 3DEP elevation · version 4 geology from the Geologic Map of Nevada (Crafford 2007, USGS Data Series 249) · earlier geology from the Nevada Bureau of Mines and Geology state map via the USGS State Geologic Map Compilation · land from the BLM's surface management and wilderness maps, checked December 29, 2026 · contains modified Copernicus Sentinel data 2023–2025 · literature from Merriam (1906, 1908) to Klein et al. (2020).<br>
     Basemap: Esri World Topographic Map. Code, notebooks and every number on this page: <a href="https://github.com/bdgroves/project-paleowave">github.com/bdgroves/project-paleowave</a>. The story behind it: <a href="https://brooksgroves.com/blog/paleowave-rechecked-post.html">on the blog</a>. More projects at <a href="https://brooksgroves.com">brooksgroves.com</a>.
   </div>
 </footer>
@@ -199,6 +202,8 @@ const COL = {basin:'#2c7a6b', slope:'#c58a2a', ridge:'#a23b2c'};
 const get = async u => { const r = await fetch(u + '?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
 const fmtDay = iso => { const [y,m,d] = iso.slice(0,10).split('-').map(Number); return new Date(y, m-1, d).toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric'}); };
 const ll = c => `${c[1].toFixed(3)}°N ${Math.abs(c[0]).toFixed(3)}°W`;
+
+const landText = p => p.land === 'BLM' ? 'BLM' + (p.special ? ', ' + esc(p.special) : '') : ({tribal:'Tribal land', military:'Military land', private:'Private land'}[p.land] || esc(p.land));
 
 function zoom(src, cap){ const d = $('zoom'); d.querySelector('img').src = src; d.querySelector('p').textContent = cap; d.showModal(); }
 $('zoom').addEventListener('click', () => $('zoom').close());
@@ -232,30 +237,30 @@ async function main(){
       fillColor: COL[f.properties.setting], fillOpacity:.9}),
     onEachFeature:(f, l) => { const p = f.properties; l.bindPopup(`<b>Target #${p.rank}</b><div class="m">${ll(f.geometry.coordinates)} · ${p.elev_m.toLocaleString()} m · slope ${p.slope}°</div>
       Score <b style="font-size:15px">${p.score.toFixed(2)}</b> · ${p.setting} (TPI ${p.tpi > 0 ? '+' : ''}${p.tpi} m)<br>
-      ${p.km_known} km from the nearest known place · ${p.km_triassic ? p.km_triassic + ' km from' : 'on'} the mapped Triassic
+      ${p.km_known} km from the nearest known place · ${p.km_triassic ? p.km_triassic + ' km from' : 'on'} the mapped Triassic<br>${p.land === 'BLM' ? landText(p) : `<b style="font-size:14px;color:#a23b2c">${landText(p)}: don't go without permission</b>`}
       ${p.panel ? `<img src="site/panels/${p.panel}.jpg" alt="Terrain close-up ${p.panel}" onclick="zoom('outputs/lidar_${p.panel}.png','${p.panel} · target #${p.rank}')">` : ''}`, {maxWidth:340}); }}).addTo(map);
 
   // honesty cards
-  const v = checks.v12, g = checks.geology, t = checks.tri;
+  const v = checks.v12, nt = checks.v12_no_ruggedness, v3 = checks.v3, g = checks.geology, gf = checks.geology_full_map, t = checks.tri;
   const cards = [
-    {k:'Repeat records', big:`${v.places_found} of ${v.places}`, was:`claimed ${Math.round(v.recall_by_record*100)}% found`,
-     p:`The ${checks.records} training records sit at only ${checks.places} places; one spot holds ${checks.largest_place_records}. Testing by leaving out one record left its twins in training. Leaving out whole places, the v1/v2 model recognises ${v.places_found} of ${v.places} it hadn't seen (${Math.round(v.recall_by_place_records*100)}% of records), not ${Math.round(v.recall_by_record*100)}%.`},
-    {k:'Ruggedness, measured twice', big:`${t.fossil_ratio} vs ${t.background_ratio}`, was:'"strongest predictor"',
-     p:`Ruggedness per unit of slope: ${t.fossil_ratio} at the fossil sites, ${t.background_ratio} at the comparison points. In v1 and v2, ruggedness at the fossil sites came from an 8 m DEM and one formula, and at the comparison points from an 18 m fetch and another. Set against slope, the two don't share a scale, so the top feature was partly measuring the measurement. v3 re-sampled everything from the same rasters, but it re-ranked the candidates v1 and v2 had found.`},
-    {k:'Inside the formation?', big:`${g.targets_on_unit} of ${g.targets}`, was:'"every pixel within the formation"',
-     p:`None of the fifty targets is on the Triassic marine rocks of the state geologic map; the median is ${g.target_median_km} km away. Only ${g.records_on_unit} of the ${checks.records} known records land on that layer either, which I first blamed on the map's scale. The real reason: the layer kept just two of the state map's Triassic units and left out the Luning and Gabbs rocks. Version 4 uses all of them.`},
+    {k:'Repeat records', big:`${v.places_found} of ${v.places}`, was:`one record at a time: ${Math.round(v.recall_by_record*100)}%`,
+     p:`The ${checks.records} training records sit at only ${checks.places} map pins; one pin holds ${checks.largest_place_records}. Testing by leaving out one record left its twins in training. Leaving out whole places, the v1/v2 model recognises ${v.places_found} of ${v.places} it hadn't seen (two had no elevation data). That count is shaky: it was 7 of 16 with an older version of scikit-learn. And the six-record pin is a rough one, probably 25 km from Fossil Hill, the area those bones came from.`},
+    {k:'Ruggedness, measured twice', big:`${t.fossil_ratio} vs ${t.background_ratio}`, was:'"the single strongest predictor"',
+     p:`Ruggedness per unit of slope: ${t.fossil_ratio} at the fossil sites, ${t.background_ratio} at the comparison points. In v1 and v2, ruggedness at the fossil sites came from an 8 m DEM and one formula, and at the comparison points from an 18 m fetch and another. Set against slope, the two don't share a scale, so the top feature was partly measuring the measurement. v3 tried to fix that by sampling everything from the same rasters, but ${v3.background_unmeasured} of its ${v3.background} comparison points were outside the elevation file and got the median as a stand-in. It also only re-ranked the candidates v1 and v2 had found.`},
+    {k:'Inside the formation?', big:`${g.targets_on_unit} of ${g.targets}`, was:'"every candidate pixel within the TRc formation extent"',
+     p:`None of the fifty targets is on the Triassic layer the model used; the median is ${g.target_median_km} km away. Only ${g.records_on_unit} of the ${checks.records} known records land on it either, because it kept just two of the state map's Triassic units and left out the Luning and Gabbs rocks. On version 4's fuller map, ${gf.targets_on_unit} of the fifty are on marine Triassic rock, the median is ${gf.target_median_km} km away, and ${gf.records_on_unit} of the ${checks.records} records land on it.`},
   ];
   $('cards').innerHTML = cards.map(c => `<div class="card"><h3>${c.k}</h3><div class="big">${c.big}</div><div class="was">${esc(c.was)}</div><p>${c.p}</p></div>`).join('');
-  $('checknote').innerHTML = `What still holds: the model separates fossil terrain from random terrain well when tested on whole held-out places (AUC ${v.auc_by_place}, against ${v.auc_by_record} the old way), and it flags only ${Math.round(v.background_flagged*100)}% of random comparison points. It has learned something real about where the known sites sit. It just knows ${checks.places} places, and none of its targets has been walked yet.`;
+  $('checknote').innerHTML = `What still holds: less than I first wrote here. Tested on whole held-out places, the earlier model scores an AUC of ${v.auc_by_place.toFixed(2)}, where 1 is perfect and 0.5 is a coin toss. But that leans on the ruggedness I measured two ways. Take ruggedness out and it drops to about ${nt.auc_by_place.toFixed(1)}, and even that may flatter it: most of what's left is slope, which came from the same two sources, and without that it's ${checks.v12_no_ruggedness_no_slope.auc_by_place.toFixed(2)}, close to a coin toss. The comparison points were also kept at least 25 km from the 16 places tested. It looks better than chance, and it's a long way from reliable. It knows ${checks.places} map pins, and as far as I know nobody has walked its targets.`;
 
   // targets table and gallery
   const rows = targets.features.map(f => ({...f.properties, c: f.geometry.coordinates}));
   $('targets').querySelector('tbody').innerHTML = rows.slice(0, 20).map(p => `<tr>
     <td>${p.rank}</td><td>${ll(p.c)}</td><td>${p.score.toFixed(2)}</td>
     <td><span class="pill" style="background:${COL[p.setting]}">${p.setting}</span></td>
-    <td>${p.km_known} km</td><td>${p.km_triassic} km</td>
+    <td>${p.km_known} km</td><td>${p.km_triassic} km</td><td class="wrap">${landText(p)}</td>
     <td>${p.panel ? `<a href="#" onclick="zoom('outputs/lidar_${p.panel}.png','${p.panel} · target #${p.rank}');return false">${p.panel}</a>` : '–'}</td></tr>`).join('')
-    + `<tr><td colspan="7" class="wrap" style="color:var(--stone)">…and 30 more on the map.</td></tr>`;
+    + `<tr><td colspan="8" class="wrap" style="color:var(--stone)">…and 30 more on the map.</td></tr>`;
   $('gallery').innerHTML = rows.filter(p => p.panel).map(p => `<figure><img loading="lazy" src="site/panels/${p.panel}.jpg" alt="Terrain close-up ${p.panel}"
       onclick="zoom('outputs/lidar_${p.panel}.png','${p.panel} · target #${p.rank}')"><figcaption>Target #${p.rank} · ${p.panel} · ${p.setting}, TPI ${p.tpi > 0 ? '+' : ''}${p.tpi} m · score ${p.score.toFixed(2)}</figcaption></figure>`).join('');
 }
@@ -276,7 +281,7 @@ async function main4(){
     T.forEach(p => {
       L.marker([p.lat, p.lon], {icon: L.divIcon({className:'', iconSize:[30,18], iconAnchor:[15,9],
         html:`<div style="background:${p.tierA ? '#e0ad44' : '#f3dca4'};color:#0d2b1f;font:700 12px/18px 'Barlow Condensed',sans-serif;text-align:center;border:1.5px solid #0d2b1f;border-radius:3px">${p.id}</div>`})})
-        .addTo(map).bindPopup(`<b>${p.id}</b><div class="m">${ll([p.lon, p.lat])} · ${esc(p.land)} · slope ${p.slope}°</div>${esc(p.unit)}<br>${p.km_known} km from the nearest known place
+        .addTo(map).bindPopup(`<b>${p.id}</b><div class="m">${ll([p.lon, p.lat])} · ${landText(p)} · slope ${p.slope}°</div>${esc(p.unit)}<br>${p.km_known} km from the nearest known place
           ${p.panel ? `<img src="site/${p.panel}" alt="Close-up of ${p.id}" onclick="zoom('site/${p.panel}','${p.id}')">` : ''}`, {maxWidth:360});
     });
   } catch(e) { console.error(e); }
@@ -288,7 +293,7 @@ async function main4(){
       {k:'The rock', big:`${g.in_area} of ${g.places}`, was:'"0 of 50 targets on Triassic rock"',
        p:`Of the ${g.places} places PBDB has ichthyosaurs, ${g.in_area} are on or within a kilometre of a mapped Triassic marine formation. Those formations, plus the kilometre, are ${g.area_km2.toLocaleString()} km², about 3% of Nevada; the ichthyosaur formations themselves are ${g.tierA_km2.toLocaleString()} km². The rest of the places have rough coordinates or sit in rock the 1:250,000 map lumps with something else.`},
       {k:'The test', big:`${en.top25} of ${en.n}`, was:'',
-       p:`Leaving each known place out in turn, along with anything within 5 km of it, and asking where it ranks among all ${g.cells.toLocaleString()} cells of the search area: ${en.top25} of ${en.n} land in the top quarter, ${en.top10} in the top tenth, and the median is the ${th(en.median_percentile)} percentile. A random cell would be the 50th.`},
+       p:`Leaving each known place out in turn, along with anything within 5 km of it, and asking where it ranks among all ${g.cells.toLocaleString()} cells of the search area: ${en.top25} of ${en.n} land in the top quarter, ${en.top10} in the top tenth, and the median is the ${th(en.median_percentile)} percentile. A random cell would be the 50th. The other ${g.places - en.n} known places are outside the search area, so they couldn't be tested.`},
       {k:'What does the work', big:`${pct(fs.median_percentile)} vs ${pct(ft.median_percentile)}`, was:'',
        p:`The satellite evidence (bare, carbonate-bright ground, judged over a whole hillside) does most of it: on its own the known places rank at the ${th(fs.median_percentile)} percentile, against the ${th(ft.median_percentile)} for terrain alone and the ${th(d0.median_percentile)} for distance to the mapped rock. My hand-built "bare limestone" index, without any learning, managed the ${th(ex.median_percentile)}: worse than chance.`},
     ];
@@ -297,7 +302,7 @@ async function main4(){
   } catch(e) { console.error(e); }
   try {
     $('targets4').querySelector('tbody').innerHTML = T.map(p => `<tr><td><b>${p.id}</b></td><td>${ll([p.lon, p.lat])}</td>
-      <td class="wrap">${esc(p.unit)}</td><td>${p.km_known} km</td><td>${p.slope}°</td><td>${esc(p.land)}</td>
+      <td class="wrap">${esc(p.unit)}</td><td>${p.km_known} km</td><td>${p.slope}°</td><td class="wrap">${landText(p)}</td>
       <td>${p.panel ? `<a href="#" onclick="zoom('site/${p.panel}','${p.id}');return false">${p.id}</a>` : '–'}</td></tr>`).join('');
     $('gallery4').innerHTML = T.filter(p => p.panel).map(p => `<figure><img loading="lazy" src="site/${p.panel}" alt="Close-up of ${p.id}: satellite image and hillshade"
       onclick="zoom('site/${p.panel}','${p.id}')"><figcaption>${p.id} · ${esc(p.unit.split(';')[0])} · ${p.km_known} km from a known place</figcaption></figure>`).join('');

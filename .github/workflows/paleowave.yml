@@ -22,7 +22,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: pip install -q geopandas pandas numpy scikit-learn pillow
+      # scikit-learn is pinned: the re-check's counts move between versions (7 of 16 places with 1.8.0, 9 with 1.9.1)
+      - run: pip install -q geopandas pandas numpy scikit-learn==1.9.1 pillow
       - name: Check PBDB for Nevada ichthyosaurs (keeps last week's file if PBDB doesn't answer)
         run: python tools/pbdb.py || echo "::warning::PBDB didn't answer; keeping the last check"
       - name: Build the page's data

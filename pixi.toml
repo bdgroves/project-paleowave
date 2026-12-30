@@ -39,7 +39,7 @@ python = "3.12.*"
 geopandas = "*"
 pandas = "*"
 numpy = "*"
-scikit-learn = "*"
+scikit-learn = "1.9.1.*"          # pinned: the re-check's counts move between versions
 pillow = "*"
 
 [feature.site.tasks]

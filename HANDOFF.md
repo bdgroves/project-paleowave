@@ -38,7 +38,9 @@ Paste or attach this at the start of a new chat. It covers where things stand on
 The page is live (Pages enabled October 4).
 
 **The October recheck (earlier v1–v3 models):**
-- The 30 records sit at 18 places. Holding out whole places, the model recognises 7 of 16 places it hadn't seen.
+- The 30 records sit at 18 map pins. Holding out whole places, the model recognises 9 of 16 it hadn't seen with scikit-learn 1.9.1 (7 of 16 with 1.8.0; now pinned).
+- **Corrected December 29, 2026 (fact-check):** AUC 0.86 falls to about 0.7 without the mismatched ruggedness. Without slope as well it's about 0.55, close to a coin toss. Notebook 07 did hold out whole places in March (10 of 16, easier pass mark); only v3 held out single records. v3 filled 523 of its 982 comparison points with the median. "89%" was never in the old README. The six-record pin is probably 25 km from the real site, Fossil Hill. On the full map 5 of the fifty v3 targets are on marine Triassic rock.
+- **Land, checked December 29, 2026:** `data/land_check.csv`. Seven v3 targets are not public land (five tribal, one military, one private). Six v4 targets are in the Cain Mountain Wilderness, two in the Augusta Mountains WSA. The GPX/KMZ hold the first version's list and carry a warning.
 - Ruggedness was measured two different ways for fossil sites and background points (7.7 vs 1.9 per unit of slope).
 - **Corrected later the same day:** I first blamed a "too coarse 1:500,000 map" for no targets landing on Triassic rock. In fact the old Triassic layer left out the Luning and Gabbs units altogether.
 
