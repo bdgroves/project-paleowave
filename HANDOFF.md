@@ -75,7 +75,7 @@ The page is live (Pages enabled October 4).
 The page is live (Pages enabled October 4).
 
 **The recheck:** `tools/check.py` writes `site/checks.json`, with scikit-learn pinned at 1.9.1 because the counts shift between versions.
-- **E02 "validation":** E02 is 69 km from the Coyote Canyon Mammoth Site (its outline is OSM way 1363154300) and sits on a flattened water patch in the Yakima Valley. The dig has run since 2008, with the bones found in 1999. The final model ranks E02 23rd of 25.
+- **E02 "validation":** E02 is 69 km from the Coyote Canyon Mammoth Site (its outline is OSM way 1363154300) and sits on a flattened water patch in the Yakima Valley. The dig has run since 2010, with the bones found in 1999. (IceWave was fact-checked December 30, 2026; its own HANDOFF.md has the current notes.) The final model ranks E02 23rd of 25.
 - **East model's 36/40:** every background point got a default lithology score of 0.5, so "not 0.5" meant "fossil". It reproduces as 37/40. Without that score, holding out whole places, AUC is 0.65 (10 of 28 places found, while flagging 18% of background).
 - **Zero terrain:** 23 of 40 east records (all of Montana plus 5 in Idaho) had all-zero terrain, so the model learned that zeros mean fossils. The top 6 east targets are on water: Lake Bryan, Lower Granite Lake, Bear Lake, Waptus Lake, Lake Wallula and others.
 - **West model:** AUC 0.890 drops to 0.63 on terrain alone. 6 of its 31 records are in British Columbia.
